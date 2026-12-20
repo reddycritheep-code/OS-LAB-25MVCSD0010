@@ -2,8 +2,6 @@
 
 **Ritheep · 25MVCSD0010**
 
-Adapted from [yagnasribitra-cell’s OS lab](https://github.com/yagnasribitra-cell/OS-LAB-EXPERIMENTS/tree/main/EXPERIMENT%20NO%20-%203). The screenshots are edited examples. No commands were run for this version.
-
 
 ## Topic: System Calls
 
