@@ -2,7 +2,6 @@
 
 **Ritheep - 25MVCSD0010**
 
-Adapted from [yagnasribitra-cell](https://github.com/yagnasribitra-cell/OS-LAB-EXPERIMENTS/tree/main/EXPERIMENT%20NO%20-%202). The screenshots are edited examples. No commands were run for this version.
 
 ## File Permissions, Process Commands and Shell Scripting
 
